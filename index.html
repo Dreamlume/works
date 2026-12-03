@@ -13395,6 +13395,74 @@
             padding: clamp(24px, 3vw, 42px);
         }
 
+        .performance-source-unlock {
+            width: min(100%, 540px);
+        }
+
+        .performance-source-unlock h3 {
+            margin: 0 56px 16px 0;
+            color: var(--accent-teal-text);
+            font-size: clamp(1.25rem, 2vw, 1.5rem);
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        .performance-source-unlock__controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .performance-source-unlock input,
+        .performance-source-unlock button {
+            min-height: 52px;
+            border-radius: 12px;
+            font: inherit;
+        }
+
+        .performance-source-unlock input {
+            flex: 1 1 210px;
+            min-width: 0;
+            padding: 0 16px;
+            border: 1px solid #93c6c2;
+            background: rgba(255, 255, 255, 0.86);
+            color: var(--ink);
+        }
+
+        .performance-source-unlock input::placeholder {
+            color: var(--text-secondary);
+        }
+
+        .performance-source-unlock button {
+            flex: 1 0 88px;
+            padding: 0 24px;
+            border: 1px solid transparent;
+            background: #0f766e;
+            color: #fff;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .performance-source-unlock button:hover:not(:disabled) {
+            background: #115e59;
+        }
+
+        .performance-source-unlock :is(input, button):focus-visible {
+            outline: 2px solid #0f766e;
+            outline-offset: 3px;
+        }
+
+        .performance-source-unlock button:disabled {
+            opacity: 0.7;
+            cursor: wait;
+        }
+
+        .performance-source-unlock [role="status"]:not(:empty) {
+            margin: 10px 0 0;
+            color: var(--text-body);
+            font-size: 0.875rem;
+        }
+
         .performance-source-modal__head {
             padding-right: 42px;
         }
@@ -17081,44 +17149,7 @@
                     <div class="performance-source-entry">
                         <button class="performance-source-open" type="button" data-performance-source-open>数据依据入口 <span>→</span></button>
                     </div>
-                    <div class="performance-evidence-grid" hidden>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/project-total-2504-2506-v20260730.png" aria-label="查看腾讯加巨量项目整体数据">
-                            <img src="筛选/数据/project-total-2504-2506-v20260730.png" alt="腾讯加巨量项目整体数据" loading="lazy">
-                            <span>腾讯＋巨量｜项目整体</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/personal-zqs-2504-2506-v20260730.png" aria-label="查看腾讯加巨量个人ZQS数据">
-                            <img src="筛选/数据/personal-zqs-2504-2506-v20260730.png" alt="腾讯加巨量个人ZQS数据" loading="lazy">
-                            <span>腾讯＋巨量｜个人ZQS</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/project-2504-2506-total.png" aria-label="查看腾讯项目整体数据">
-                            <img src="筛选/数据/project-2504-2506-total.png" alt="腾讯项目整体数据" loading="lazy">
-                            <span>腾讯｜项目整体</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/overall-2504-2506-personal.png" aria-label="查看腾讯个人ZQS数据">
-                            <img src="筛选/数据/overall-2504-2506-personal.png" alt="腾讯个人ZQS数据" loading="lazy">
-                            <span>腾讯｜个人ZQS</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/project-2507-2509-total.png" aria-label="查看巨量项目整体数据">
-                            <img src="筛选/数据/project-2507-2509-total.png" alt="巨量项目整体数据" loading="lazy">
-                            <span>巨量｜项目整体</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/overall-2507-2509-personal.png" aria-label="查看巨量个人ZQS数据">
-                            <img src="筛选/数据/overall-2507-2509-personal.png" alt="巨量个人ZQS数据" loading="lazy">
-                            <span>巨量｜个人ZQS</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-05_25-07.png" aria-label="查看25年5至7月紫龙系列数据">
-                            <img src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-05_25-07.png" alt="25年5至7月紫龙系列数据" loading="lazy">
-                            <span>25年5—7月｜紫龙系列</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-08_25-10.png" aria-label="查看25年8至10月紫龙系列数据">
-                            <img src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-08_25-10.png" alt="25年8至10月紫龙系列数据" loading="lazy">
-                            <span>25年8—10月｜紫龙系列</span>
-                        </button>
-                        <button class="performance-evidence-card case-preview-trigger" type="button" data-case-src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-11_25-12.png" aria-label="查看25年11至12月紫龙系列数据">
-                            <img src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-11_25-12.png" alt="25年11至12月紫龙系列数据" loading="lazy">
-                            <span>25年11—12月｜紫龙系列</span>
-                        </button>
-                    </div>
+                    
                 </section>
                 <div class="performance-block-head">
                     <div class="performance-material-heading">
@@ -17192,53 +17223,14 @@
         <div class="performance-source-modal__panel" role="dialog" aria-modal="true" aria-labelledby="performance-source-title">
             <button class="performance-source-modal__close" type="button" data-performance-source-close aria-label="关闭数据依据">×</button>
             <div class="performance-source-modal__body">
-                <div class="performance-source-modal__head">
-                    <span>DATA SOURCE</span>
-                    <h3 id="performance-source-title">数据口径与后台依据</h3>
-                    <p>用于核对统计周期、平台范围与关键指标来源；后台截图仅作为数据凭证，不在主页默认展开。</p>
-                </div>
-
-                <section class="performance-source-group">
-                    <span>01 数据口径</span>
-                    <div class="performance-source-rules">
-                        <article>
-                            <h4>个人整体素材</h4>
-                            <p><b>统计周期：</b>2025.05–2026.07</p>
-                            <p><b>平台：</b>腾讯＋巨量</p>
-                            <p><b>统计范围：</b>个人产出素材对应投放表现</p>
-                            <p><b>核心指标：</b>个人花费、项目花费、展示、点击、转化、注册、7日付费、7日ROI等</p>
-                        </article>
-                        <article>
-                            <h4>紫龙系列</h4>
-                            <p><b>统计周期：</b>2025.05–2025.12</p>
-                            <p><b>平台：</b>腾讯广告3.0</p>
-                            <p><b>统计范围：</b>紫龙系列素材对应投放表现</p>
-                            <p><b>补充说明：</b>CTR 仅展示统计窗口内阶段峰值</p>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="performance-source-group">
-                    <span>02 个人整体素材数据依据</span>
-                    <div class="performance-source-shot-grid">
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/project-total-2504-2506-v20260730.png" aria-label="查看腾讯加巨量项目整体数据"><img src="筛选/数据/project-total-2504-2506-v20260730.png" alt="腾讯加巨量项目整体数据" loading="lazy"><em>腾讯＋巨量｜项目整体</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/personal-zqs-2504-2506-v20260730.png" aria-label="查看腾讯加巨量个人ZQS数据"><img src="筛选/数据/personal-zqs-2504-2506-v20260730.png" alt="腾讯加巨量个人ZQS数据" loading="lazy"><em>腾讯＋巨量｜个人ZQS</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/project-2504-2506-total.png" aria-label="查看腾讯项目整体数据"><img src="筛选/数据/project-2504-2506-total.png" alt="腾讯项目整体数据" loading="lazy"><em>腾讯｜项目整体</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/overall-2504-2506-personal.png" aria-label="查看腾讯个人ZQS数据"><img src="筛选/数据/overall-2504-2506-personal.png" alt="腾讯个人ZQS数据" loading="lazy"><em>腾讯｜个人ZQS</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/project-2507-2509-total.png" aria-label="查看巨量项目整体数据"><img src="筛选/数据/project-2507-2509-total.png" alt="巨量项目整体数据" loading="lazy"><em>巨量｜项目整体</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/overall-2507-2509-personal.png" aria-label="查看巨量个人ZQS数据"><img src="筛选/数据/overall-2507-2509-personal.png" alt="巨量个人ZQS数据" loading="lazy"><em>巨量｜个人ZQS</em></button>
-                    </div>
-                </section>
-
-                <section class="performance-source-group">
-                    <span>03 紫龙系列数据依据</span>
-                    <div class="performance-source-shot-grid performance-source-shot-grid--series">
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-05_25-07.png" aria-label="查看25年5至7月紫龙系列数据"><img src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-05_25-07.png" alt="25年5至7月紫龙系列数据" loading="lazy"><em>25年5—7月｜紫龙系列</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-08_25-10.png" aria-label="查看25年8至10月紫龙系列数据"><img src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-08_25-10.png" alt="25年8至10月紫龙系列数据" loading="lazy"><em>25年8—10月｜紫龙系列</em></button>
-                        <button class="performance-source-shot case-preview-trigger" type="button" data-case-src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-11_25-12.png" aria-label="查看25年11至12月紫龙系列数据"><img src="筛选/数据/2025-05_2025-12/腾讯紫龙/25-11_25-12.png" alt="25年11至12月紫龙系列数据" loading="lazy"><em>25年11—12月｜紫龙系列</em></button>
-                    </div>
-                </section>
-            </div>
+    <form class="performance-source-unlock" data-evidence-unlock>
+      <h3 id="performance-source-title">数据依据</h3>
+      <div class="performance-source-unlock__controls">
+        <input id="evidence-password" type="password" autocomplete="current-password" placeholder="请输入访问密码" aria-label="访问密码" aria-describedby="evidence-status" required>
+        <button type="submit">解锁</button>
+      </div>
+      <p id="evidence-status" role="status" data-evidence-status></p>
+    </form></div>
         </div>
     </div>
 
@@ -19738,14 +19730,14 @@
                 caseLightbox.setAttribute('aria-hidden', 'true');
             }
 
-            document.querySelectorAll('.case-preview-trigger').forEach(trigger => {
-                trigger.addEventListener('click', () => {
-                    openCaseLightbox(
-                        trigger.dataset.caseSrc,
-                        trigger.getAttribute('aria-label'),
-                        Boolean(trigger.closest('#performance'))
-                    );
-                });
+            document.addEventListener('click', event => {
+                const trigger = event.target.closest('.case-preview-trigger');
+                if (!trigger) return;
+                openCaseLightbox(
+                    trigger.dataset.caseSrc,
+                    trigger.getAttribute('aria-label'),
+                    Boolean(trigger.closest('#performance'))
+                );
             });
             caseLightboxClose?.addEventListener('click', closeCaseLightbox);
             caseLightbox.addEventListener('click', event => {
@@ -20812,6 +20804,7 @@
             }
         });
     </script>
+<script src="scripts/unlock-performance-source.js" defer></script>
 </body>
 </html>
 
