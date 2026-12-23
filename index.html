@@ -16910,6 +16910,39 @@
                 height: 34px;
             }
         }
+
+        /* Viewport-sized containers already provide their own side gutters. */
+        @media (max-width: 1024px) {
+            .section.performance-section,
+            .section.works-section,
+            .section.ai-systems-section,
+            .section.video-section,
+            .section.contact-section {
+                padding-inline: 0;
+            }
+
+            #store-assets .store-package-module {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            #store-assets .store-package-detail {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            #store-assets .store-main-display {
+                min-width: 0;
+                max-width: 100%;
+            }
+        }
+
+        /* At 900px and below About switches to a percentage width. */
+        @media (min-width: 901px) and (max-width: 1024px) {
+            .section.about-section {
+                padding-inline: 0;
+            }
+        }
     </style>
 </head>
 <body>
