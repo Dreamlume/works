@@ -16912,15 +16912,27 @@
         }
 
         /* Viewport-sized containers already provide their own side gutters. */
-        @media (max-width: 1024px) {
-            .section.performance-section,
-            .section.works-section,
-            .section.ai-systems-section,
-            .section.video-section,
-            .section.contact-section {
-                padding-inline: 0;
+        .section.performance-section,
+        .section.works-section,
+        .section.ai-systems-section,
+        .section.video-section,
+        .section.contact-section {
+            padding-inline: 0;
+        }
+
+        /* Both arrows are absolutely positioned, so only the track needs a column. */
+        @media (min-width: 769px) {
+            #store-assets .store-package-carousel {
+                grid-template-columns: minmax(0, 1fr);
             }
 
+            #store-assets .store-package-track {
+                justify-self: center;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 1024px) {
             #store-assets .store-package-module {
                 grid-template-columns: minmax(0, 1fr);
             }
@@ -16938,7 +16950,7 @@
         }
 
         /* At 900px and below About switches to a percentage width. */
-        @media (min-width: 901px) and (max-width: 1024px) {
+        @media (min-width: 901px) {
             .section.about-section {
                 padding-inline: 0;
             }
